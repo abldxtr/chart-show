@@ -93,7 +93,7 @@ export default function Chart({ title, data }: ChartProps) {
   }, [data]);
 
   return (
-    <div className=" mb-8 ">
+    <div className="mb-8 ">
       <h2>{title}</h2>
       <svg ref={svgRef}></svg>
     </div>
