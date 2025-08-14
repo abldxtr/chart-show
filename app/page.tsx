@@ -14,7 +14,7 @@ const dataJson = rawData as ChartFile[];
 
 export default function Page() {
   return (
-    <main style={{ padding: "2rem" }}>
+    <main className=" p-8 ">
       {dataJson.map((chart, idx) => (
         <Chart key={idx} title={chart.title} data={chart.data} />
       ))}

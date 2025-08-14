@@ -95,7 +95,7 @@ export default function Chart({ title, data }: ChartProps) {
   }, [data]);
 
   return (
-    <div style={{ marginBottom: "2rem" }}>
+    <div className=" mb-8 ">
       <h2>{title}</h2>
       <svg ref={svgRef}></svg>
     </div>
