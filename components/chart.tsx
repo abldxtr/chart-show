@@ -3,9 +3,7 @@
 import * as d3 from "d3";
 import { useEffect, useRef } from "react";
 
-type ChartData =
-  | [number, number | null] // single series
-  | [number, (number | null)[]]; // multi series
+type ChartData = [number, number | null] | [number, (number | null)[]];
 
 interface ChartProps {
   title: string;
